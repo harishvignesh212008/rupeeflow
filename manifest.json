@@ -1,9 +1,10 @@
 {
+  "id": "/rupeeflow/",
   "name": "RupeeFlow — Money Manager",
   "short_name": "RupeeFlow",
   "description": "Private offline personal money manager for cash, online spending, and lent money.",
-  "start_url": "./",
-  "scope": "./",
+  "start_url": "/rupeeflow/",
+  "scope": "/rupeeflow/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#070b14",
@@ -11,13 +12,13 @@
   "prefer_related_applications": false,
   "icons": [
     {
-      "src": "./icon-192.png",
+      "src": "/rupeeflow/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./icon-512.png",
+      "src": "/rupeeflow/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
